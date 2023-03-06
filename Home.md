@@ -3,17 +3,17 @@
 Дизайн-макет - https://www.figma.com/file/aBOO0PmYD1ToIFhBMLJmGs/Cranio-worldwide?node-id=0%3A1&t=f5Qj7BdEBN1kkPzE-0
 
 Задачи в общем пространстве - https://qa.princeofprocrastination.art/projects/therapist/issues
-
+***
 ## Ветки и коммиты
-Пример именования веток:
+_**Пример именования веток:**_
 
-feature/<здесь краткое описание содержимого> или bug/<здесь краткое описание исправления>.
+> feature/<здесь краткое описание содержимого> или bug/<здесь краткое описание исправления>.
 
 Например, feature/authorization, feature/new-design, bug/form-styles.
 
-Пример именования коммитов:
+_**Пример именования коммитов:**_
 
-<разновидность изменений>: <краткое описание требуемых изменений>.
+> <разновидность изменений>: <краткое описание требуемых изменений>.
 
 Например, 'fix: rewrite error messages', 'feat: add validation to main form'.
 
