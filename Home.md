@@ -5,6 +5,8 @@
 Фичлист - https://docs.google.com/spreadsheets/d/1L_iIM6PrV0u3Vv1KuId1N_Lskh6gUvCzr8PW-Ok8USI/edit#gid=0
 
 Задачи в общем пространстве - https://qa.princeofprocrastination.art/projects/therapist/issues
+
+Документация Next.js - https://nextjs.org/docs/getting-started
 ***
 ## Ветки и коммиты
 _**Пример именования веток:**_
