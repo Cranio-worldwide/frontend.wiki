@@ -1,5 +1,11 @@
 # Документация frontend части проекта
 ## Полезные ссылки
+
+Развернутый фронтенд - https://cranio-worldwide.tk/
+
+API-документация - https://cranio-worldwide.tk/docs/swagger
+https://cranio-worldwide.tk/docs/redoc
+
 Дизайн-макет - https://www.figma.com/file/aBOO0PmYD1ToIFhBMLJmGs/Cranio-worldwide?node-id=0%3A1&t=f5Qj7BdEBN1kkPzE-0
 
 Фичлист - https://docs.google.com/spreadsheets/d/1L_iIM6PrV0u3Vv1KuId1N_Lskh6gUvCzr8PW-Ok8USI/edit#gid=0
