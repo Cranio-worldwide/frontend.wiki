@@ -12,7 +12,7 @@ https://cranio-worldwide.tk/docs/redoc
 Фичлист - https://docs.google.com/spreadsheets/d/1L_iIM6PrV0u3Vv1KuId1N_Lskh6gUvCzr8PW-Ok8USI/edit#gid=0
 
 Задачи в общем пространстве - https://qa.princeofprocrastination.art/projects/therapist/issues
-
+https://github.com/orgs/Cranio-worldwide/projects
 Документация Next.js - https://nextjs.org/docs/getting-started
 
 Админка - https://cranio-worldwide.tk/admin/
