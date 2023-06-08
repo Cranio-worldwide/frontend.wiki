@@ -6,6 +6,7 @@
 API-документация - https://cranio-worldwide.tk/docs/swagger
 https://cranio-worldwide.tk/docs/redoc
 
+
 Дизайн-макет - https://www.figma.com/file/aBOO0PmYD1ToIFhBMLJmGs/Cranio-worldwide?node-id=0%3A1&t=f5Qj7BdEBN1kkPzE-0
 
 Фичлист - https://docs.google.com/spreadsheets/d/1L_iIM6PrV0u3Vv1KuId1N_Lskh6gUvCzr8PW-Ok8USI/edit#gid=0
@@ -13,6 +14,13 @@ https://cranio-worldwide.tk/docs/redoc
 Задачи в общем пространстве - https://qa.princeofprocrastination.art/projects/therapist/issues
 
 Документация Next.js - https://nextjs.org/docs/getting-started
+
+Админка - https://cranio-worldwide.tk/admin/
+
+email: [root@root.root](mailto:root@root.root)
+
+password: root
+
 ***
 ## Ветки и коммиты
 _**Пример именования веток:**_
